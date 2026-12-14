@@ -50,5 +50,10 @@
   # Automount external drives for Nautilus
   services.udisks2.enable = true;
 
+  nix.settings.experimental-features = [
+    "nix-command"
+    "flakes"
+  ];
+
   nix.settings.auto-optimise-store = true;
 }
