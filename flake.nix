@@ -38,6 +38,14 @@
             ./modules/graphical
           ];
         };
+        tinbolw-PC = nixpkgs.lib.nixosSystem {
+          inherit system;
+          specialArgs = { inherit pkgs-unstable; };
+          modules = [
+            ./hosts/nixos/tinbolw-PC/configuration.nix
+            ./modules
+          ];
+        };
       };
     };
 }
