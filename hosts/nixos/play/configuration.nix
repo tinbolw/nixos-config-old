@@ -20,7 +20,7 @@
   # Kernel parameters
   boot.kernelParams = [ "i915.enable_psr=0" ];
 
-  networking.hostName = "nixos"; # Define your hostname.
+  networking.hostName = "play"; # Define your hostname.
   # networking.wireless.enable = true;  # Enables wireless support via wpa_supplicant.
 
   # Configure network proxy if necessary

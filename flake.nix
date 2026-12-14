@@ -29,11 +29,11 @@
             ./modules/graphical
           ];
         };
-        nixos = nixpkgs.lib.nixosSystem {
+        play = nixpkgs.lib.nixosSystem {
           inherit system;
           specialArgs = { inherit pkgs-unstable; };
           modules = [
-            ./hosts/nixos/nixos/configuration.nix
+            ./hosts/nixos/play/configuration.nix
             ./modules
             ./modules/graphical
           ];
