@@ -11,7 +11,7 @@
 
 {
   programs.niri.enable = true;
-  programs.dms-shell = {
+  programs.dux-shell = {
     enable = true;
     package = pkgs-unstable.dux-shell;
   };
